@@ -1,0 +1,17 @@
+﻿# Arduino / ESP32
+.build/
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Arduino IDE
+*.tmp
+*.log
+.sketches/
+__vm/
+
+# Sistema
+.DS_Store
+Thumbs.db

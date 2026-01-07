@@ -1,0 +1,6 @@
+﻿feat: firmware ESP32 do IndFlow (base)
+
+- envio de produção e utilidades
+- POST duplicado para PROD e DEV
+- intervalo de envio em 5 segundos
+- suporte a múltiplas redes WiFi
